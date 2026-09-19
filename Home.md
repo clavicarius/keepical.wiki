@@ -1,4 +1,4 @@
-# Keepical — Wiki
+# keep iCal — Wiki
 
 Welcome to the code wiki for **Keepical**.
 
