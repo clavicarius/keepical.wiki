@@ -7,9 +7,48 @@ loss-minimizing editing of `.ics` files without losing unknown properties,
 > **Core promise:** If you only change an event title, all other properties of that
 > event **and** all other `VEVENT`s remain as byte-identical as possible.
 
+## Live links
+
+*   [Hosted app (GitHub Pages)](https://clavicarius.github.io/keepical/)
+*   [GitHub Wiki](https://github.com/clavicarius/keepical/wiki)
+
+## Navigation
+
+| Page | Content |
+| --- | --- |
+| [Architecture](Architecture) | Guiding principle (raw/patch), data model, export strategy |
+| [Parser](Parser) | Unfolding, content-line split, component tree, VEVENT interpretation |
+| [Export & Validation](Export-and-Validation) | Folding, patch serializer, validation, export report |
+| [UI](UI) | Web Components structure, list, editor, RRULE, report |
+| [Testing](Testing) | Fixtures, roundtrip tests, acceptance criteria |
+| [Roadmap](Roadmap) | Development phases 1–6 and status |
+| [Deployment](Deployment) | GitHub Pages, Actions workflow, setup commands |
+| [Versioning](VERSIONING) | Automatic SemVer tags and Pages deploy |
+
+## Quick start
+
+```bash
+npm install
+npm run dev       # Dev server
+npm test          # Roundtrip and parser tests
+npm run build     # Production build to dist/
+```
+
+## Directory overview
+
+```text
+src/
+  model/     Data model (rawLines + parsed) and editing operations
+  parser/    Unfolding, content-line split, component tree, VEVENT interpretation
+  export/    Folding, raw-vs-patch serialization
+  validate/  Structural checks + export report/diff
+  ui/        Web Components (list, editor, RRULE, report)
+test/        Vitest fixtures and tests
+docs/        This wiki
+```
 
 ## Wiki conventions
 
-- Each page describes **one** topic and links to the relevant source files.
-- Code references use paths relative to the project root, for example `src/export/patch.ts`.
-- Diagrams use Mermaid and are rendered directly by GitHub.
+*   Each page describes **one** topic and links to the relevant source files.
+*   Code references use paths relative to the project root, for example `src/export/patch.ts`.
+*   Diagrams use Mermaid and are rendered directly by GitHub.
