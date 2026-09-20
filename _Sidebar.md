@@ -7,6 +7,7 @@
 *   [Export & Validation](Export-and-Validation)
 *   [UI](UI)
 *   [Field reference](Field-reference)
+*   [Decision records](Decision-Records)
 *   [Testing](Testing)
 *   [Roadmap](Roadmap)
 *   [Deployment](Deployment)
