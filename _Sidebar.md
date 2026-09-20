@@ -6,6 +6,7 @@
 *   [Parser](Parser)
 *   [Export & Validation](Export-and-Validation)
 *   [UI](UI)
+*   [Field reference](Field-reference)
 *   [Testing](Testing)
 *   [Roadmap](Roadmap)
 *   [Deployment](Deployment)

@@ -1,4 +1,4 @@
-# keep iCal — Wiki
+# Keepical — Wiki
 
 Welcome to the code wiki for **Keepical**.
 
@@ -28,6 +28,8 @@ Instead, every component is stored twice — as **original lines** (`rawLines`) 
 | [Parser](Parser) | Unfolding, content-line split, component tree, VEVENT interpretation |
 | [Export & Validation](Export-and-Validation) | Folding, patch serializer, validation, export report |
 | [UI](UI) | Web Components structure, list, editor, RRULE, report |
+| [Field reference](Field-reference) | Event fields, accepted values, parameters, and examples |
+| [Decision records](Decision-Records) | Small implementation decisions that affect editor behavior |
 | [Testing](Testing) | Fixtures, roundtrip tests, acceptance criteria |
 | [Roadmap](Roadmap) | Development phases 1–6 and status |
 | [Deployment](Deployment) | GitHub Pages, Actions workflow, setup commands |
